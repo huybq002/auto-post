@@ -1,0 +1,1 @@
+tôi cần tạo script để AI claude code chạy job schedule hằng ngày đăng bài lên trang fanpage facebook, workflow sẽ là AI research chủ đề tin tức công nghệ hot trong ngày sau đó viết một bài post để tăng lượt tương tác cho page, nếu được thì sẽ chia sẻ vào các group công nghệ đã tham gia
